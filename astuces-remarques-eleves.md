@@ -53,7 +53,7 @@ Voici un guide qui regroupe les remarques et astuces données lors des revues de
 - **Favicon** : ajoutez une icône à votre site. Le bloc complet (toutes les tailles) est dans l'article [Créer une page web de base](https://m293.tirtho.ch/articles/page-web-de-base/). La version minimale :
 
   ```html
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="Img/favicon.ico">
   ```
 
 - **CSS** : `normalize.css` en local (pas de CDN), puis votre `main.css` après.
